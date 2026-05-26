@@ -22,13 +22,6 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-MANIFEST
-
-# Virtual environments
-venv/
-ENV/
-env/
-.venv
 
 # IDEs
 .vscode/
@@ -36,43 +29,16 @@ env/
 *.swp
 *.swo
 *~
-.project
-.pydevproject
-.settings/
 
 # OS
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
 
 # Arquivos grandes ou sensíveis
 JSON_TCHXCHANGE.json
 
-# Outputs temporários gerados pelos testes
+# Outputs temporários
 examples/merged_output.json
 examples/test_report.txt
 examples/techxchange_merged.json
 examples/techxchange_merged_report.txt
-
-# Logs
-*.log
-
-# Jupyter Notebooks
-.ipynb_checkpoints/
-*.ipynb
-
-# pytest
-.pytest_cache/
-.coverage
-htmlcov/
-
-# mypy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Made with Bob
