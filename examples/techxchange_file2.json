@@ -1,0 +1,83 @@
+{
+  "data": {
+    "responseCode": "0",
+    "responseMessage": "Success",
+    "chartData": {
+      "name": "Session Overview - File 2",
+      "pageSize": 10,
+      "numberOfResults": 10,
+      "items": [
+        {
+          "status": "New",
+          "submitted date": "05/22/2026 11:41 AM",
+          "code": "TEC-3821",
+          "ibm techxchange conference priority products": "IBM Maximo",
+          "attendee type": "IBM Business Partner",
+          "submitter name": "Eduardo Melon",
+          "title": "Brazil Telco industry IT Modernization",
+          "session type": "Technology Breakout",
+          "company name (3)": "Logicalis",
+          "participant role": "Speaker",
+          "full name": "Eduardo Melon",
+          "country": "Brazil"
+        },
+        {
+          "status": "Approved",
+          "submitted date": "05/20/2026 09:15 AM",
+          "code": "TEC-3801",
+          "ibm techxchange conference priority products": "IBM Cloud",
+          "attendee type": "IBM Employee",
+          "submitter name": "Maria Silva",
+          "title": "Cloud Native Development Best Practices",
+          "session type": "Workshop",
+          "company name (3)": "IBM",
+          "participant role": "Speaker",
+          "full name": "Maria Silva",
+          "country": "Brazil"
+        },
+        {
+          "status": "New",
+          "submitted date": "05/23/2026 10:00 AM",
+          "code": "TEC-3850",
+          "ibm techxchange conference priority products": "IBM Security",
+          "attendee type": "IBM Business Partner",
+          "submitter name": "Ana Costa",
+          "title": "Zero Trust Security Architecture",
+          "session type": "Technology Breakout",
+          "company name (3)": "SecurePartner",
+          "participant role": "Speaker",
+          "full name": "Ana Costa",
+          "country": "Brazil"
+        },
+        {
+          "status": "Pending Review",
+          "submitted date": "05/23/2026 11:30 AM",
+          "code": "TEC-3855",
+          "ibm techxchange conference priority products": "IBM Quantum",
+          "attendee type": "IBM Employee",
+          "submitter name": "Roberto Lima",
+          "title": "Quantum Computing for Business Applications",
+          "session type": "Workshop",
+          "company name (3)": "IBM",
+          "participant role": "Speaker",
+          "full name": "Roberto Lima",
+          "country": "Brazil"
+        },
+        {
+          "status": "New",
+          "submitted date": "05/23/2026 03:45 PM",
+          "code": "TEC-3860",
+          "ibm techxchange conference priority products": "IBM Blockchain",
+          "attendee type": "IBM Business Partner",
+          "submitter name": "Patricia Gomes",
+          "title": "Blockchain Solutions for Supply Chain",
+          "session type": "Technology Breakout",
+          "company name (3)": "ChainPartner",
+          "participant role": "Speaker",
+          "full name": "Patricia Gomes",
+          "country": "Brazil"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "data": {
+    "responseCode": "0",
+    "responseMessage": "Success",
+    "chartData": {
+      "name": "Session Overview - File 1",
+      "pageSize": 10,
+      "numberOfResults": 10,
+      "items": [
+        {
+          "status": "New",
+          "submitted date": "05/22/2026 12:03 PM",
+          "code": "TEC-3842",
+          "ibm techxchange conference priority products": "IBM watsonx Orchestrate",
+          "attendee type": "IBM Business Partner",
+          "submitter name": "Leandro Daflon",
+          "title": "Enterprise Agentic AI: Orchestrating the Entire Company Through Prompts",
+          "session type": "Technology Breakout",
+          "company name (3)": "PrimeUp",
+          "participant role": "Speaker",
+          "full name": "Joao Condack",
+          "country": "Brazil",
+          "ibm techxchange conference technical tracks": "AI Productivity"
+        },
+        {
+          "status": "New",
+          "submitted date": "05/22/2026 12:03 PM",
+          "code": "TEC-3842",
+          "ibm techxchange conference priority products": "IBM watsonx Orchestrate",
+          "attendee type": "IBM Business Partner",
+          "submitter name": "Leandro Daflon",
+          "title": "Enterprise Agentic AI: Orchestrating the Entire Company Through Prompts",
+          "session type": "Technology Breakout",
+          "company name (3)": "PrimeUp",
+          "participant role": "Speaker",
+          "full name": "Leandro Daflon",
+          "country": "Brazil",
+          "ibm techxchange conference technical tracks": "AI Productivity"
+        },
+        {
+          "status": "New",
+          "submitted date": "05/22/2026 11:41 AM",
+          "code": "TEC-3821",
+          "ibm techxchange conference priority products": "IBM Maximo",
+          "attendee type": "IBM Business Partner",
+          "submitter name": "Eduardo Melon",
+          "title": "Brazil Telco industry IT Modernization",
+          "session type": "Technology Breakout",
+          "company name (3)": "Logicalis",
+          "participant role": "Speaker",
+          "full name": "Eduardo Melon",
+          "country": "Brazil"
+        },
+        {
+          "status": "Approved",
+          "submitted date": "05/20/2026 09:15 AM",
+          "code": "TEC-3801",
+          "ibm techxchange conference priority products": "IBM Cloud",
+          "attendee type": "IBM Employee",
+          "submitter name": "Maria Silva",
+          "title": "Cloud Native Development Best Practices",
+          "session type": "Workshop",
+          "company name (3)": "IBM",
+          "participant role": "Speaker",
+          "full name": "Maria Silva",
+          "country": "Brazil"
+        },
+        {
+          "status": "New",
+          "submitted date": "05/21/2026 02:30 PM",
+          "code": "TEC-3815",
+          "ibm techxchange conference priority products": "IBM Watson",
+          "attendee type": "IBM Business Partner",
+          "submitter name": "Carlos Santos",
+          "title": "AI-Powered Customer Service Solutions",
+          "session type": "Technology Breakout",
+          "company name (3)": "TechPartner",
+          "participant role": "Speaker",
+          "full name": "Carlos Santos",
+          "country": "Brazil"
+        }
+      ]
+    }
+  }
+}

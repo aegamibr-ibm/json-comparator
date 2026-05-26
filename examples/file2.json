@@ -1,0 +1,58 @@
+[
+  {
+    "id": 3,
+    "name": "Pedro Oliveira",
+    "email": "pedro.oliveira@email.com",
+    "age": 25,
+    "city": "Belo Horizonte",
+    "department": "Vendas"
+  },
+  {
+    "id": 4,
+    "name": "Ana Costa",
+    "email": "ana.costa@email.com",
+    "age": 30,
+    "city": "Curitiba",
+    "department": "Marketing"
+  },
+  {
+    "id": 5,
+    "name": "Carlos Ferreira",
+    "email": "carlos.ferreira@email.com",
+    "age": 35,
+    "city": "Porto Alegre",
+    "department": "Financeiro"
+  },
+  {
+    "id": 9,
+    "name": "Lucas Rodrigues",
+    "email": "lucas.rodrigues@email.com",
+    "age": 26,
+    "city": "Recife",
+    "department": "TI"
+  },
+  {
+    "id": 10,
+    "name": "Camila Martins",
+    "email": "camila.martins@email.com",
+    "age": 31,
+    "city": "Manaus",
+    "department": "Vendas"
+  },
+  {
+    "id": 11,
+    "name": "Ricardo Pereira",
+    "email": "ricardo.pereira@email.com",
+    "age": 38,
+    "city": "Goiânia",
+    "department": "Operações"
+  },
+  {
+    "id": 12,
+    "name": "Patricia Gomes",
+    "email": "patricia.gomes@email.com",
+    "age": 33,
+    "city": "Belém",
+    "department": "Marketing"
+  }
+]

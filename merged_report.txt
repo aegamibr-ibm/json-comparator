@@ -1,0 +1,26 @@
+	======================================================================
+JSON COMPARISON AND MERGE REPORT
+======================================================================
+
+SUMMARY:
+  Total records in File 1: 100
+  Total records in File 2: 29
+  Unique records after merge: 129
+  Duplicates removed: 0
+
+DETAILED ANALYSIS:
+  Records only in File 1: 100
+  Records only in File 2: 29
+  Common records (duplicates): 0
+
+SAMPLE UNIQUE RECORDS FROM FILE 1 (first 3):
+  1. {"status": "New", "submitted date": "05/22/2026 11:36 AM", "code": "TEC-3811", "ibm techxchange conf...
+  2. {"status": "New", "submitted date": "05/22/2026 12:03 PM", "code": "TEC-3842", "ibm techxchange conf...
+  3. {"status": "New", "submitted date": "05/18/2026 1:50 PM", "code": "TEC-2300", "ibm techxchange confe...
+
+SAMPLE UNIQUE RECORDS FROM FILE 2 (first 3):
+  1. {"status": "New", "submitted date": "04/14/2026 7:43 AM", "code": "TEC-1412", "ibm techxchange confe...
+  2. {"status": "New", "submitted date": "03/27/2026 8:43 AM", "code": "TEC-1184", "ibm techxchange confe...
+  3. {"status": "New", "submitted date": "04/06/2026 12:18 PM", "code": "TEC-1317", "ibm techxchange conf...
+
+======================================================================

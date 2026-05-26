@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "João Silva",
+    "email": "joao.silva@email.com",
+    "age": 28,
+    "city": "São Paulo",
+    "department": "TI"
+  },
+  {
+    "id": 2,
+    "name": "Maria Santos",
+    "email": "maria.santos@email.com",
+    "age": 32,
+    "city": "Rio de Janeiro",
+    "department": "RH"
+  },
+  {
+    "id": 3,
+    "name": "Pedro Oliveira",
+    "email": "pedro.oliveira@email.com",
+    "age": 25,
+    "city": "Belo Horizonte",
+    "department": "Vendas"
+  },
+  {
+    "id": 4,
+    "name": "Ana Costa",
+    "email": "ana.costa@email.com",
+    "age": 30,
+    "city": "Curitiba",
+    "department": "Marketing"
+  },
+  {
+    "id": 5,
+    "name": "Carlos Ferreira",
+    "email": "carlos.ferreira@email.com",
+    "age": 35,
+    "city": "Porto Alegre",
+    "department": "Financeiro"
+  },
+  {
+    "id": 6,
+    "name": "Juliana Almeida",
+    "email": "juliana.almeida@email.com",
+    "age": 27,
+    "city": "Brasília",
+    "department": "TI"
+  },
+  {
+    "id": 7,
+    "name": "Roberto Lima",
+    "email": "roberto.lima@email.com",
+    "age": 40,
+    "city": "Salvador",
+    "department": "Operações"
+  },
+  {
+    "id": 8,
+    "name": "Fernanda Souza",
+    "email": "fernanda.souza@email.com",
+    "age": 29,
+    "city": "Fortaleza",
+    "department": "RH"
+  }
+]
